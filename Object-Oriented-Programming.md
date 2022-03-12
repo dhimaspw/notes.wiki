@@ -1,4 +1,4 @@
-## BASIC OF OOP
+## Basic of OOP
 The foundation of Object Oriented Programming are:
 - `Class` which is a blueprint that can contain `variables` and `method`.
 - `Object` that declared based on selected class.
@@ -50,7 +50,7 @@ The variables `name`, `color`, and `race` is an instance which initialized whene
 ```
 It shows that each object has their own instances values, such as different name, age, and race. However, both object shares the value of `population` and `countpopulation()` method can be called through object (although the compiler will give warning saying static method should be called in a static way) and using default class.   
 ***
-## ABSTRACTION
+## Abstraction
 ```java
 public abstract class Art {
     // abstract method
