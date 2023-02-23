@@ -206,14 +206,14 @@ Is a dynamic data structure to store item without specifying exact number of con
 
 
 ```cpp
-// initialization
+// Declaration
 struct Node
 {
    struct Node *next;
    int data;
 };
 
-// Declaration
+// Initialization
 struct Node *head = NULL;
 
 ```
