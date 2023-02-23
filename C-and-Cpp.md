@@ -239,40 +239,10 @@ void insertLast(Node **head, int data){
 }
 ```
 Basic operation of Linked List is to it as the first element (head). It is done by creating a temporary node that held the desired value then set its next pointer into current head. After that set the temporary node as the new head. 
+
 To insert new element at the end, we have to traverse from head to the last element (which signified by NULL pointer). Then create a new node with desired value and set the current last node next pointer into it. 
+
 The `count` variable is just a global variable that may comes in handy to get information about total of elements in the Linked List.  
-```cpp
-void insertAfterIndex(Node **head, int index, int data){
-    // prevent out of bounds insertion
-    if (index > count) return;
-    if (index+1 == count) {
-        insertLast(head,data);
-        return;
-    }
-    int current = 0;
-    struct Node *temp1 = (*head);
-    while (current!=index) {
-        current ++;
-        temp1 = temp1->next;
-    }
-    struct Node *temp2 = new Node;
-    temp2->data = data;
-    temp2->next = temp1->next;
-    temp1->next = temp2;
-    count++;
-}
-void insertAfterData(Node **head, int target, int data){
-    int current = 0;
-    struct Node *temp = (*head);
-    while (current < count) {
-        if (temp->data == target) {
-            insertAfterIndex(head,current,data);
-        } 
-        temp = temp->next;
-        current ++;
-    }
-}
-```
 
 .... .... ....
 work in progress
