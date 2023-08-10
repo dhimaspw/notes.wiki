@@ -65,7 +65,7 @@ The variable type is assigned during the program compilation. `getMax()` is call
 
 ***
 ## Stack
-Is an container of objects that are inserted (push) and removed (pop) according to LIFO principle. Imagine having a tube, with an opening in one side, to contain a tennis balls. In this case, every tennis ball is the object and the tube is the stack. The first tennis ball that inserted into the stack will be at the bottom and the last tennis ball will be at the top. Since there is only one opening, only ball at the top will be accessible. By default, stack is a is a modified form of a *double ended queue* or *deque* to be short.  
+Is a container of objects that are inserted (push) and removed (pop) according to LIFO principle. Imagine having a tube, with an opening in one side, to contain a tennis balls. In this case, every tennis ball is the object and the tube is the stack. The first tennis ball that inserted into the stack will be at the bottom and the last tennis ball will be at the top. Since there is only one opening, only ball at the top will be accessible. By default, stack is a is a modified form of a *double ended queue* or *deque* to be short.  
 ```cpp
  template <class Type, class Container=deque<Type>> class stack;
 ```
