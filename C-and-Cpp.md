@@ -194,14 +194,19 @@ This double ended queue can be improved further by making it circular. The curre
 Is a dynamic data structure to store item without specifying exact number of container. Therefore, Linked List can be continuously resized.
 ### Linked List vs Array
 - Total Size
+
     Array have fixed size, while Linked List size is dynamic
 - Resize
+
     To resize an array, we have to allocate new memory, copy modified array to the new memory, then release the old memory. However, to resize a Linked List is quite easy since each item have the pointer to the next item.
-- Access
+-   Access
+
     Array item can be accessed through the index. However, Linked List requires to traverse from the head until specified item.
-- Location
+-   Location
+
     Elements are at contiguous location since the memory is allocated according to the array size. However, location of Linked List elements are not contiguous.
-- Space
+-   Space
+
     Array not require extra memory space for pointer of the next item. However, Linked List will require extra memory space to save pointer to the next element.
 
 
